@@ -1,7 +1,7 @@
 # 期刊质量控制政策（Venue QC）
 
 > 背景：实际使用中，智能体反复把 J Pathol Inform（细分对口但低档）、Computers in
-> Biology and Medicine（已被 SCIE 除名）等期刊当作投稿目标。根因有二：
+> Biology and Medicine（已被 SCIE 除名）等期刊当作投稿目标。根因有三：
 > ①**检索池锚定**——按主题检索命中的论文天然集中在小众 OA 刊；②**OA 超额代表**——
 > 能抓到全文的多为开放获取刊，进一步扭曲池子；③期刊收录状态是动态的，
 > 模型训练数据可能滞后（CBM 2025 年被 Clarivate 处置时，多数模型仍视其为正常期刊）。
