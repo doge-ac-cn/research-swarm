@@ -1,6 +1,6 @@
 ---
 name: research-swarm
-description: "Research topic discovery and experiment planning pipeline for medical imaging AI papers, executed by multi-agent swarms. Use when the user asks to survey literature for a modality/organ/task, inventory public datasets, generate research ideas, score/rank proposals with multiple expert personas, run novelty or scoop checks, expand a proposal into a paper-grade plan, produce an executable experiment plan for a training team, or integrate privately-held datasets (私有数据/自有数据访谈与接入). Trigger words: 找课题、开题、调研、文献盘点、数据集盘点、评分排序、查新、实验计划、研究方案、自有数据、私有队列."
+description: "Research topic discovery and experiment planning pipeline for medical imaging AI papers, executed by multi-agent swarms. Use when the user asks to survey literature for a modality/organ/task, inventory public datasets, generate research ideas, score/rank proposals with multiple expert personas, run novelty or scoop checks, expand a proposal into a paper-grade plan, produce an executable experiment plan for a training team, integrate privately-held datasets (私有数据/自有数据访谈与接入), or ground clinical endpoints in top clinical journals (Radiology / Lancet Digital Health / Nature Medicine / Modern Pathology 等). Trigger words: 找课题、开题、调研、文献盘点、数据集盘点、评分排序、查新、实验计划、研究方案、自有数据、私有队列、临床期刊、临床顶刊、临床证据、临床终点、专科旗舰."
 ---
 
 # research-swarm — 课题发现与实验规划蜂群
@@ -17,7 +17,7 @@ description: "Research topic discovery and experiment planning pipeline for medi
 ## 流水线总览
 
 ```
-P0 目标定义(人工) → P1 文献检索 → P2 数据集盘点(含证伪) → P2.5 私有数据访谈(六问) → P3 思路生成(缺口卡→方案卡；同域缺口+跨域机制迁移；3簇×5轴)
+P0 目标定义(人工) → P1 三轨文献检索(A 方法配方 / B 临床证据与终点 / C 数据论文) → P2 数据集盘点(含证伪) → P2.5 私有数据访谈(六问) → P3 思路生成(缺口卡→方案卡；同域缺口+跨域机制迁移；3簇×5轴)
   → P4 有效性门+三专家评分 → [人工:选TopN] → P5 逐案查重(含结构性新颖性判定) → [人工:继续/转向/降级]
   → P6 方案展开 → P7 窗口与竞对侦察 → 实验计划(交接执行版)
 ```
@@ -25,7 +25,7 @@ P0 目标定义(人工) → P1 文献检索 → P2 数据集盘点(含证伪) �
 | 阶段 | 提示词位置 | 并行度 | 产出物 | 人工门 |
 |---|---|---|---|---|
 | P0 | `references/pipeline-prompts.md` §P0 | — | 目标定义 | 填写 |
-| P1 | 同上 §P1 | 2-4 | 检索详析表+排除清单+配方归纳 | — |
+| P1 | 同上 §P1 | 3-6（按轨拆） | 三轨详析表+配方归纳+**临床终点清单**+院内依赖区地图 | 旗舰池 30 秒确认 |
 | P2 | 同上 §P2 | 3-4 | 数据集卡片墙+证伪清单+泄漏链图 | — |
 | P2.5 | 同上 §P2.5 | 主控↔委托人六问 | 私有数据卡片+属性→价值映射+接入 gate | **访谈本身** |
 | P3 | 同上 §P3 | **3 起步（缺口卡→方案卡，按主题簇×5 轴）** | 缺口卡 + 思路总目录 N≈12-16 | 筛明显不可行 |

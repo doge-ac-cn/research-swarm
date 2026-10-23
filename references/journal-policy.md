@@ -48,3 +48,32 @@ P4 评分中"期刊匹配度"一律对照 P0 声明的期刊档位清单打分�
   未过检查的期刊不得出现在推荐位
 - 涉及"已被除名期刊上的近期论文"时，照常引用但加一句期刊状态说明
   （除名不影响已发表论文的学术效力，但影响"该刊是活跃发表地"的暗示）
+
+## 三角色定义（检索池 ≠ 证据池 ≠ 投稿目标）
+
+- **检索池**：进检索不设限。任何期刊的主题相关论文都可入池作为证据与语境
+  ——"主题相关 ≠ 期刊合格"只约束投稿目标，不约束检索与引用。
+- **证据池**：P1 Track B（临床证据轨）期刊——临床顶刊与学科旗舰。其论文是临床终点、
+  痛点与部署叙事的引用来源，喂 P3"临床消费方"字段与 P4-a 临床考官；**默认不是投稿目标**。
+- **投稿目标**：只来自 P0 声明清单 + 本文件四道检查。委托人可把个别临床顶刊
+  （如 Lancet Digital Health）升级为投稿目标：须 P0 显式声明 + 过四道 QC，
+  并接受其收录现实——临床顶刊几乎只收院内/部署数据，公开数据工作投它需要
+  外测、部署或真实世界证据故事。
+
+## 学科旗舰清单（Track B 检索池按专科展开；快照性质，使用前复核收录与预警状态）
+
+- 通用临床/综合：Radiology · Lancet Digital Health · Nature Medicine ·
+  Nature Communications · npj Digital Medicine · Science Translational Medicine ·
+  Lancet Oncology · JAMA / JAMA Neurology / JAMA Oncology
+- 肿瘤：npj Precision Oncology · Neuro-Oncology · Annals of Oncology ·
+  Journal of Clinical Oncology · Cancer Cell
+- 病理：Modern Pathology · American Journal of Surgical Pathology · Histopathology ·
+  Laboratory Investigation · Virchows Archiv · Brain Pathology
+- 神经/卒中/退行：Stroke · Neurology · Alzheimer's & Dementia · Movement Disorders ·
+  Journal of Nuclear Medicine (JNM) · European Journal of Nuclear Medicine and
+  Molecular Imaging (EJNMMI)
+- 放疗：International Journal of Radiation Oncology Biology Physics（红皮，IJROBP）·
+  Radiotherapy and Oncology（绿皮）· Practical Radiation Oncology
+
+**用法**：P0 只写专科名 → 主控按本清单展开 Track B 检索池 → 开工前交人工 30 秒确认
+增删（附查证日期；期刊状态动态，每年更新一次本清单）。
