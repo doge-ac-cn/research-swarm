@@ -2,7 +2,7 @@
 
 **A multi-agent swarm pipeline that turns "a modality / an organ" into novelty-checked, ranked research proposals and executable experiment plans — built for medical imaging AI papers.** It follows the project through to frozen results (Gate 2); interpretation, writing, revision and release continue in the companion skill [`manuscript-swarm`](manuscript-swarm/).
 
-Battle-tested through three full research rounds (breast → lung-nodule × breast → malignancy-prediction portfolio). Across those rounds the pipeline's built-in checks intercepted **8 data-fact errors, 1 citation hallucination, and 3 phantom datasets** — before any GPU time was spent.
+Battle-tested through three full research rounds. Across those rounds the pipeline's built-in checks intercepted **8 data-fact errors, 1 citation hallucination, and 3 phantom datasets** — before any GPU time was spent.
 
 [中文说明（README.zh-CN.md）](README.zh-CN.md)
 
