@@ -1,0 +1,4 @@
+figure_id,claim_id,cited_in,file,script,panel,value_name,value,source_artifact,sha256,registry_key,note
+Fig. 1,C1,§3.1,figures/fig1_overview.png,scripts/fig1.py,,,schematic,,,,no data; schematic only
+Fig. 2,C1,§3.2,figures/fig2_main.png,scripts/fig2.py,a,main_metric,0.812,outputs/exp1_table.csv,{{sha256}},exp1.main.metric,first cited in §3.2
+Fig. 2,C2,§3.2,figures/fig2_main.png,scripts/fig2.py,b,ablation,0.791,outputs/exp2_table.csv,{{sha256}},exp2.ablation.nobias,cited by letter (Fig. 2b)

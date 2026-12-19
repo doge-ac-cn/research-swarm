@@ -1,6 +1,6 @@
 # research-swarm
 
-**A multi-agent swarm pipeline that turns "a modality / an organ" into novelty-checked, ranked research proposals and executable experiment plans — built for medical imaging AI papers.** It follows the project through to frozen results (Gate 2); interpretation, writing, revision and release continue in the companion skill [`manuscript-swarm`](https://github.com/doge-ac-cn/manuscript-swarm).
+**A multi-agent swarm pipeline that turns "a modality / an organ" into novelty-checked, ranked research proposals and executable experiment plans — built for medical imaging AI papers.** It follows the project through to frozen results (Gate 2); interpretation, writing, revision and release continue in the companion skill [`manuscript-swarm`](manuscript-swarm/).
 
 Battle-tested through three full research rounds (breast → lung-nodule × breast → malignancy-prediction portfolio). Across those rounds the pipeline's built-in checks intercepted **8 data-fact errors, 1 citation hallucination, and 3 phantom datasets** — before any GPU time was spent.
 
@@ -86,11 +86,15 @@ examples/
 assets/
   pipeline_overview.{zh,en}.{png,svg}  # plain-language overview figure (canonical copy)
   draw_overview.py            # figure generator (Pillow)
+manuscript-swarm/            # companion skill: writing, revision and release — its own SKILL.md (install below)
+  SKILL.md  references/  templates/  scripts/  examples/
 ```
 
 ## Quickstart
 
 - **As a skill**: clone into your agent's skills directory; the SKILL.md frontmatter triggers on 找课题 / 调研 / 查新 / 实验计划 / novelty check / dataset inventory, etc.
+  The companion skill sits in the sub-directory `manuscript-swarm/`; link it next to the clone so it is discovered as its own skill:
+  `ln -s research-swarm/manuscript-swarm <skills-dir>/manuscript-swarm` (or copy the directory).
 - **As a playbook**: fill P0, then follow the minimal orchestration plan in `references/orchestration.md` §8.5 — four parallel batches (5–6 + 3 + 3 + 5 agents) and four human decision points in this skill (six across both skills), ≤30 min each.
 
 ## License

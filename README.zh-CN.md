@@ -1,6 +1,6 @@
 # research-swarm
 
-**一套多智能体蜂群流水线：把"某个模态/器官"变成已查新、已排序、可直接开工的研究方案与实验计划——面向医学影像 AI 论文。** 流水线跟到实验结果冻结（门二）；结果解读、写作、修改、发布由姊妹 skill [`manuscript-swarm`](https://github.com/doge-ac-cn/manuscript-swarm) 接续。
+**一套多智能体蜂群流水线：把"某个模态/器官"变成已查新、已排序、可直接开工的研究方案与实验计划——面向医学影像 AI 论文。** 流水线跟到实验结果冻结（门二）；结果解读、写作、修改、发布由姊妹 skill [`manuscript-swarm`](manuscript-swarm/) 接续。
 
 经过三轮完整调研实践验证（乳腺 → 肺结节×乳腺 → 恶变预测组合）。流水线内置的检查在
 任何 GPU 时间花费之前，拦截了 **8 处数据事实错误、1 处引用幻觉、3 个幻影数据集**。
@@ -101,12 +101,16 @@ examples/
 assets/
   pipeline_overview.{zh,en}.{png,svg}  # 全流程图·通俗版（正典）
   draw_overview.py            # 流程图生成脚本
+manuscript-swarm/            # 姊妹 skill：写稿、改稿、发布——有自己的 SKILL.md（安装见下）
+  SKILL.md  references/  templates/  scripts/  examples/
 ```
 
 ## 快速开始
 
 - **作为技能**：clone 到你的智能体技能目录；SKILL.md frontmatter 会在
   找课题/调研/查新/实验计划/数据集盘点/自有数据 等语境下自动触发。
+  姊妹 skill 在子目录 `manuscript-swarm/`；在 skills 根目录下给它建一个符号链接，它就作为独立 skill 被发现：
+  `ln -s research-swarm/manuscript-swarm <skills 目录>/manuscript-swarm`（或把该目录复制过去）。
 - **作为手册**：填 P0，然后按 `references/orchestration.md` §8.5 的最小编排方案执行——
   四批蜂群（5–6+3+3+5 个智能体）+ 本 skill 的四个人工裁决点（两个 skill 合计 6 处），每处 ≤30 分钟。
 

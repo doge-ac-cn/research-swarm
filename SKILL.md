@@ -52,6 +52,7 @@ P0 目标定义(人工) → P1 三轨文献检索(A 方法配方 / B 临床证�
 - `templates/gate2-deliverables-template.md` — 门二其余三件：冻结来源清单、论文红线清单、事实溯源表
 - `templates/fact-card-template.md` — 事实卡（P2 出口硬检查）
 - `assets/pipeline_overview.{zh,en}.{png,svg}` — 两个 skill 的全流程图
+- `manuscript-swarm/` — 姊妹 skill（写稿、改稿、发布）的完整目录，有自己的 SKILL.md；作为独立 skill 使用时在 skills 根目录建符号链接指向它（安装见 README）
 - `examples/case-structure.md` — 一个真实课题的三件套文档结构范例（脱敏）
 
 ## 快速开始（照抄即可跑一轮）

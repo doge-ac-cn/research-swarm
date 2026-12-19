@@ -1,0 +1,3 @@
+no,bibkey,authors,title,journal,year,volume,pages,doi_or_arxiv,authors_check,venue_check,yearvolpage_check,status,source_url,note,cited_at,claim_check,checked_by,checked_on
+12,smith2020,{{authors as written in the manuscript}},{{title as written}},{{journal}},2020,{{vol}},{{pages}},10.1000/xxxx,,,,PENDING,,,"§2.1, keyword of the sentence",,,
+16,lee2022,{{authors as written}},{{title as written}},{{venue}},2022,,,2201.01234,,,,PENDING,,,"§2.2, 'the dataset contains N images'",,,
