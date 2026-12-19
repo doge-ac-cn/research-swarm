@@ -9,6 +9,36 @@
 
 ![两个 skill 的全流程](assets/pipeline_overview.zh.png)
 
+## 怎么用
+
+**适用环境**：支持 SKILL.md 技能目录、并且能派生子智能体的智能体环境，且能联网检索。本仓库在 ZCode 上验证过，
+其他环境未测。脚本只依赖 Python 标准库（只有重画流程图时需要 Pillow）。
+
+**安装**（`<技能目录>` 以你的智能体为准，例如 ZCode 的 `~/.zcode/skills`）：
+
+```
+git clone https://github.com/doge-ac-cn/research-swarm.git <技能目录>/research-swarm
+ln -s research-swarm/manuscript-swarm <技能目录>/manuscript-swarm
+```
+
+第二行让写稿的姊妹 skill 也被发现（它在子目录里，不会被自动发现）；之后 `git pull` 两个 skill 一起更新。
+不方便用符号链接时，把 `manuscript-swarm/` 复制到技能目录下也可以，更新后要重新复制。
+
+**使用**：新建一个项目文件夹，在里面打开智能体，直接说需求——
+
+- "帮我找 X 方向能做的课题" / "调研 X 的公开数据集" / "把这个想法写成研究方案或实验计划" → research-swarm
+- "把实验结果写成论文" / "改稿" / "核对参考文献" / "整理仓库准备开源" → manuscript-swarm
+
+智能体会先请你填一张目标表（研究范围、目标期刊、算力与时间约束、期刊硬约束），然后分批派智能体干活；
+产出是一套文档（研究方案、实验计划、开工指令、阶段执行包…），落在你的项目文件夹里。
+
+**你要做的事**：6 个决策点等你拍板——调研期 4 个（选哪几个思路、查新后继续还是转向、立不立项、批不批准开工），
+写作期 2 个（选主线与期刊、批准发布）；每到一处，智能体把事实和选项准备好，通常不超过 30 分钟。
+调研中途还有一次关于你自有数据的访谈；实验的算力和数据用你自己的。
+
+**花费**：从调研到实验计划的一轮完整流程，大约要跑二三十个智能体（第 1 批 5–6 个，之后每批 1–5 个）。
+智能体不能派生子智能体时，填好目标表，按 `references/orchestration.md` §8.5 的最小编排方案一批一批执行即可。
+
 ## 流水线
 
 ```
@@ -104,15 +134,6 @@ assets/
 manuscript-swarm/            # 姊妹 skill：写稿、改稿、发布——有自己的 SKILL.md（安装见下）
   SKILL.md  references/  templates/  scripts/  examples/
 ```
-
-## 快速开始
-
-- **作为技能**：clone 到你的智能体技能目录；SKILL.md frontmatter 会在
-  找课题/调研/查新/实验计划/数据集盘点/自有数据 等语境下自动触发。
-  姊妹 skill 在子目录 `manuscript-swarm/`；在 skills 根目录下给它建一个符号链接，它就作为独立 skill 被发现：
-  `ln -s research-swarm/manuscript-swarm <skills 目录>/manuscript-swarm`（或把该目录复制过去）。
-- **作为手册**：填 P0，然后按 `references/orchestration.md` §8.5 的最小编排方案执行——
-  四批蜂群（5–6+3+3+5 个智能体）+ 本 skill 的四个人工裁决点（两个 skill 合计 6 处），每处 ≤30 分钟。
 
 ## 许可
 

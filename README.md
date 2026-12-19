@@ -8,6 +8,41 @@ Battle-tested through three full research rounds. Across those rounds the pipeli
 
 ![Two skills, one pipeline](assets/pipeline_overview.en.png)
 
+## How to use
+
+**Where it runs**: any agent environment that supports SKILL.md skill directories and can spawn sub-agents, with web access.
+Verified on ZCode only. The scripts need nothing beyond the Python standard library (Pillow only to redraw the figure).
+
+**Install** (`<skills-dir>` is whatever your agent uses, e.g. `~/.zcode/skills` on ZCode):
+
+```
+git clone https://github.com/doge-ac-cn/research-swarm.git <skills-dir>/research-swarm
+ln -s research-swarm/manuscript-swarm <skills-dir>/manuscript-swarm
+```
+
+The second line makes the writing skill discoverable (it lives in a sub-directory, which is not scanned); from then on
+`git pull` updates both skills. If symlinks are inconvenient, copy `manuscript-swarm/` into the skills directory instead
+and re-copy it after updates.
+
+**Use it**: open your agent in a new project folder and just say what you want —
+
+- "find me a topic in X" / "survey the public datasets for X" / "turn this idea into a research proposal or an experiment plan" → research-swarm
+- "write this up as a paper" / "revise the draft" / "check the references" / "get the repo ready for release" → manuscript-swarm
+
+The agent first asks you to fill in a goal form (scope, target journals, compute and time constraints, journal constraints),
+then runs the work in batches of sub-agents. The output is a set of documents (research proposal, experiment plan,
+kick-off order, phase packages, …) written into your project folder.
+
+**What you do**: six decisions are yours — four during the survey (which ideas to keep, continue / pivot / downgrade after
+the novelty check, commit to a proposal, approve the kick-off order) and two during writing (pick the storyline and the
+journal, approve the release). At each one the agent lays out the facts and options; expect at most 30 minutes each.
+There is also one interview, part-way through the survey, about any private data you hold. Compute and data for the
+experiments are your own.
+
+**Cost**: one full run from survey to experiment plan spawns roughly twenty to thirty agents (5–6 in the first batch,
+1–5 in each later batch). If your agent cannot spawn sub-agents, fill in the goal form and follow the minimal orchestration
+plan in `references/orchestration.md` §8.5 batch by batch.
+
 ## The pipeline
 
 ```
@@ -89,13 +124,6 @@ assets/
 manuscript-swarm/            # companion skill: writing, revision and release — its own SKILL.md (install below)
   SKILL.md  references/  templates/  scripts/  examples/
 ```
-
-## Quickstart
-
-- **As a skill**: clone into your agent's skills directory; the SKILL.md frontmatter triggers on 找课题 / 调研 / 查新 / 实验计划 / novelty check / dataset inventory, etc.
-  The companion skill sits in the sub-directory `manuscript-swarm/`; link it next to the clone so it is discovered as its own skill:
-  `ln -s research-swarm/manuscript-swarm <skills-dir>/manuscript-swarm` (or copy the directory).
-- **As a playbook**: fill P0, then follow the minimal orchestration plan in `references/orchestration.md` §8.5 — four parallel batches (5–6 + 3 + 3 + 5 agents) and four human decision points in this skill (six across both skills), ≤30 min each.
 
 ## License
 

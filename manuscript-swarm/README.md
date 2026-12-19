@@ -13,8 +13,8 @@ skills 目录，再在 skills 根目录下给本目录建一个符号链接，�
 目录里不会被自动发现）：
 
 ```
-git clone https://github.com/doge-ac-cn/research-swarm.git <skills 目录>/research-swarm
-ln -s research-swarm/manuscript-swarm <skills 目录>/manuscript-swarm
+git clone https://github.com/doge-ac-cn/research-swarm.git <技能目录>/research-swarm
+ln -s research-swarm/manuscript-swarm <技能目录>/manuscript-swarm
 ```
 
 之后在仓库里 `git pull`，两个 skill 一起更新。克隆后若 `research-swarm/` 里还没有 `manuscript-swarm/`，
