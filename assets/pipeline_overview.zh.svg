@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="2496" viewBox="0 0 1500 2496" font-family="Noto Sans CJK SC,Noto Sans SC,Source Han Sans SC,PingFang SC,Hiragino Sans GB,Microsoft YaHei,Arial,sans-serif">
+<rect width="1500" height="2496" fill="#FFFFFF"/>
+<text x="48" y="62" font-size="33" font-weight="700" fill="#1F1F1F" text-anchor="start">一支随叫随到的 AI 研究团队</text>
+<text x="48" y="98" font-size="18" font-weight="400" fill="#555555" text-anchor="start">你说一个研究方向，一队智能体专家像实验室一样分头干活，从查文献一路做到论文和开源仓库，全程自动推进；你只在关键节点拍板。</text>
+<text x="48" y="172" font-size="17" font-weight="700" fill="#1F1F1F" text-anchor="start">全自动一条龙：</text>
+<polygon points="232.0,145 370.7142857142857,145 385.7142857142857,165.0 370.7142857142857,185 232.0,185" fill="#3C5488"/>
+<text x="313.8571428571429" y="171.0" font-size="16.5" font-weight="500" fill="#FFFFFF" text-anchor="middle">查文献</text>
+<polygon points="409.7142857142857,145 548.4285714285714,145 563.4285714285714,165.0 548.4285714285714,185 409.7142857142857,185 424.7142857142857,165.0" fill="#3C5488"/>
+<text x="491.57142857142856" y="171.0" font-size="16.5" font-weight="500" fill="#FFFFFF" text-anchor="middle">想选题</text>
+<polygon points="587.4285714285714,145 726.1428571428571,145 741.1428571428571,165.0 726.1428571428571,185 587.4285714285714,185 602.4285714285714,165.0" fill="#3C5488"/>
+<text x="669.2857142857143" y="171.0" font-size="16.5" font-weight="500" fill="#FFFFFF" text-anchor="middle">定方案</text>
+<polygon points="765.1428571428571,145 903.8571428571429,145 918.8571428571429,165.0 903.8571428571429,185 765.1428571428571,185 780.1428571428571,165.0" fill="#3C5488"/>
+<text x="847.0" y="171.0" font-size="16.5" font-weight="500" fill="#FFFFFF" text-anchor="middle">跑实验</text>
+<polygon points="942.8571428571429,145 1081.5714285714287,145 1096.5714285714287,165.0 1081.5714285714287,185 942.8571428571429,185 957.8571428571429,165.0" fill="#00A087"/>
+<text x="1024.7142857142858" y="171.0" font-size="16.5" font-weight="500" fill="#FFFFFF" text-anchor="middle">写论文</text>
+<polygon points="1120.5714285714287,145 1259.2857142857144,145 1274.2857142857144,165.0 1259.2857142857144,185 1120.5714285714287,185 1135.5714285714287,165.0" fill="#00A087"/>
+<text x="1202.4285714285716" y="171.0" font-size="16.5" font-weight="500" fill="#FFFFFF" text-anchor="middle">改稿</text>
+<polygon points="1298.2857142857142,145 1437.0,145 1452.0,165.0 1437.0,185 1298.2857142857142,185 1313.2857142857142,165.0" fill="#00A087"/>
+<text x="1380.142857142857" y="171.0" font-size="16.5" font-weight="500" fill="#FFFFFF" text-anchor="middle">打包开源</text>
+<rect x="48.0" y="207" width="454.6666666666667" height="96" rx="9" fill="#F2F4F9"/>
+<text x="70.0" y="265" font-size="36" font-weight="700" fill="#3C5488" text-anchor="start">5</text>
+<text x="103.2421875" y="263" font-size="19" font-weight="700" fill="#1F1F1F" text-anchor="start">个项目组</text>
+<text x="70.0" y="291" font-size="15" font-weight="400" fill="#555555" text-anchor="start">像实验室一样分工，成果逐组交接</text>
+<rect x="522.6666666666667" y="207" width="454.66666666666674" height="96" rx="9" fill="#F2F4F9"/>
+<text x="544.6666666666667" y="265" font-size="36" font-weight="700" fill="#00A087" text-anchor="start">22</text>
+<text x="599.1510416666667" y="263" font-size="19" font-weight="700" fill="#1F1F1F" text-anchor="start">类专家角色</text>
+<text x="544.6666666666667" y="291" font-size="15" font-weight="400" fill="#555555" text-anchor="start">一次完整流程累计有几十个智能体上场</text>
+<rect x="997.3333333333334" y="207" width="454.66666666666663" height="96" rx="9" fill="#EEF7F5"/>
+<text x="1019.3333333333334" y="265" font-size="36" font-weight="700" fill="#E64B35" text-anchor="start">6</text>
+<text x="1052.5755208333335" y="263" font-size="19" font-weight="700" fill="#1F1F1F" text-anchor="start">个拍板节点</text>
+<text x="1019.3333333333334" y="291" font-size="15" font-weight="400" fill="#555555" text-anchor="start">其余全自动；每个节点都备好事实和选项</text>
+<text x="48" y="337" font-size="19" font-weight="700" fill="#1F1F1F" text-anchor="start">a</text>
+<text x="72" y="337" font-size="20" font-weight="700" fill="#1F1F1F" text-anchor="start">五个项目组：谁干活、交出什么、哪里需要你</text>
+<rect x="1012.0703125" y="327" width="12.0" height="12" fill="#3C5488"/>
+<text x="1030.0703125" y="337" font-size="15" font-weight="400" fill="#555555" text-anchor="start">research-swarm（①–③）</text>
+<rect x="1234.2734375" y="327" width="12.0" height="12" fill="#00A087"/>
+<text x="1252.2734375" y="337" font-size="15" font-weight="400" fill="#555555" text-anchor="start">manuscript-swarm（④–⑤）</text>
+<text x="48" y="363" font-size="15" font-weight="400" fill="#555555" text-anchor="start">左侧色条 = 归属哪个 skill      ◆ = 需要你拍板（◆ 下共 6 条决定）      ◇ = 需要你到场（提供信息或过目；过目可事先授权放行）</text>
+<rect x="100" y="411" width="1352" height="275" rx="8" fill="#FFFFFF" stroke="#3C5488" stroke-width="1.5"/>
+<rect x="116" y="424" width="102.0859375" height="28" rx="14" fill="#3C5488"/>
+<text x="129" y="445" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">① 调研组</text>
+<text x="236.0859375" y="444" font-size="17" font-weight="400" fill="#1F1F1F" text-anchor="start">摸清这个方向：别人做到了哪一步、有哪些公开数据、还有什么没人做</text>
+<text x="1430" y="445" font-size="14.5" font-weight="400" fill="#555555" text-anchor="end">P0–P5</text>
+<text x="122" y="480" font-size="16" font-weight="500" fill="#3C5488" text-anchor="start">• 文献综述员（分三路）：</text>
+<text x="317.6015625" y="480" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">方法怎么做 / 临床证据 / 数据论文</text>
+<text x="122" y="506" font-size="16" font-weight="500" fill="#3C5488" text-anchor="start">• 数据侦探 ×3：</text>
+<text x="250.3203125" y="506" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">盘点公开数据集，逐个核实规模、许可、能不能用</text>
+<text x="122" y="532" font-size="16" font-weight="500" fill="#3C5488" text-anchor="start">• 点子手 ×3：</text>
+<text x="234.3203125" y="532" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">按三个主题方向各出一批选题</text>
+<text x="122" y="558" font-size="16" font-weight="500" fill="#3C5488" text-anchor="start">• 三位评分专家：</text>
+<text x="253.6015625" y="558" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">临床、方法学、投稿策略各一位，给每个选题打分排序</text>
+<text x="122" y="584" font-size="16" font-weight="500" fill="#3C5488" text-anchor="start">• 查新员（每个候选选题一位）：</text>
+<text x="365.6015625" y="584" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">逐个查“有没有人已经做过”</text>
+<line x1="996" y1="465" x2="996" y2="672" stroke="#D5DAE3" stroke-width="1.0" stroke-linecap="round"/>
+<text x="1012" y="461" font-size="14.5" font-weight="700" fill="#3C5488" text-anchor="start">交出</text>
+<text x="1012" y="481" font-size="16" font-weight="500" fill="#3C5488" text-anchor="start">• </text>
+<text x="1031.6015625" y="481" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">排好序的选题清单</text>
+<text x="1012" y="504" font-size="16" font-weight="500" fill="#3C5488" text-anchor="start">• </text>
+<text x="1031.6015625" y="504" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">每个选题的查新报告</text>
+<text x="1012" y="527" font-size="16" font-weight="500" fill="#3C5488" text-anchor="start">• </text>
+<text x="1031.6015625" y="527" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">核实过的数据集卡片</text>
+<polygon points="1018,548.5 1024.5,555 1018,561.5 1011.5,555" fill="#FFFFFF" stroke="#E64B35" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="1032" y="560" font-size="14.5" font-weight="700" fill="#E64B35" text-anchor="start">你提供</text>
+<text x="1030" y="580" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">填一次目标表；接受一次</text>
+<text x="1030" y="603" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">“你手上有什么数据”的访谈</text>
+<polygon points="1018,620.5 1024.5,627 1018,633.5 1011.5,627" fill="#E64B35"/>
+<text x="1032" y="632" font-size="14.5" font-weight="700" fill="#E64B35" text-anchor="start">你拍板</text>
+<text x="1030" y="652" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">选出候选选题</text>
+<text x="1030" y="675" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">决定继续 / 转向 / 放弃</text>
+<rect x="100" y="730" width="1352" height="203" rx="8" fill="#FFFFFF" stroke="#7E6148" stroke-width="1.5"/>
+<rect x="116" y="743" width="138.0859375" height="28" rx="14" fill="#7E6148"/>
+<text x="129" y="764" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">② 规划方案组</text>
+<text x="272.0859375" y="763" font-size="17" font-weight="400" fill="#1F1F1F" text-anchor="start">把选中的选题写成能直接开工的研究方案和实验计划</text>
+<text x="1430" y="764" font-size="14.5" font-weight="400" fill="#555555" text-anchor="end">P6–P7 · 实验计划</text>
+<text x="122" y="799" font-size="16" font-weight="500" fill="#7E6148" text-anchor="start">• 方案设计师：</text>
+<text x="237.6015625" y="799" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">题目、核心主张、方法、数据、实验清单、失败了的退路</text>
+<text x="122" y="825" font-size="16" font-weight="500" fill="#7E6148" text-anchor="start">• 方案审稿人 ×2：</text>
+<text x="266.3203125" y="825" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">方法学一位、临床一位，背靠背审到只剩小意见</text>
+<text x="122" y="851" font-size="16" font-weight="500" fill="#7E6148" text-anchor="start">• 竞对情报员：</text>
+<text x="237.6015625" y="851" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">有没有团队快做出来了，要不要抢时间</text>
+<text x="122" y="877" font-size="16" font-weight="500" fill="#7E6148" text-anchor="start">• 实验计划员：</text>
+<text x="237.6015625" y="877" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">里程碑、验收标准、不能碰的红线</text>
+<line x1="996" y1="784" x2="996" y2="919" stroke="#D5DAE3" stroke-width="1.0" stroke-linecap="round"/>
+<text x="1012" y="780" font-size="14.5" font-weight="700" fill="#7E6148" text-anchor="start">交出</text>
+<text x="1012" y="800" font-size="16" font-weight="500" fill="#7E6148" text-anchor="start">• </text>
+<text x="1031.6015625" y="800" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">研究方案</text>
+<text x="1012" y="823" font-size="16" font-weight="500" fill="#7E6148" text-anchor="start">• </text>
+<text x="1031.6015625" y="823" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">实验计划</text>
+<text x="1012" y="846" font-size="16" font-weight="500" fill="#7E6148" text-anchor="start">• </text>
+<text x="1031.6015625" y="846" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">开工指令（附方案承诺对照表）</text>
+<polygon points="1018,867.5 1024.5,874 1018,880.5 1011.5,874" fill="#E64B35"/>
+<text x="1032" y="879" font-size="14.5" font-weight="700" fill="#E64B35" text-anchor="start">你拍板</text>
+<text x="1030" y="899" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">立项：定哪个方案上</text>
+<text x="1030" y="922" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">批准开工</text>
+<rect x="100" y="977" width="1352" height="203" rx="8" fill="#FFFFFF" stroke="#4DBBD5" stroke-width="1.5"/>
+<rect x="116" y="990" width="102.0859375" height="28" rx="14" fill="#4DBBD5"/>
+<text x="129" y="1011" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">③ 实验组</text>
+<text x="236.0859375" y="1010" font-size="17" font-weight="400" fill="#1F1F1F" text-anchor="start">搭管线、跑实验；开跑前审代码，跑完后核数字</text>
+<text x="1430" y="1011" font-size="14.5" font-weight="400" fill="#555555" text-anchor="end">阶段执行包 → 门二</text>
+<text x="122" y="1046" font-size="16" font-weight="500" fill="#4DBBD5" text-anchor="start">• 执行工程师：</text>
+<text x="237.6015625" y="1046" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">下载数据、搭管线、训练、评测、写实验日志；结果不理想时跑一组便宜的诊断实验</text>
+<text x="122" y="1072" font-size="16" font-weight="500" fill="#4DBBD5" text-anchor="start">• 代码审查员 ×2：</text>
+<text x="266.3203125" y="1072" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">开跑前查数据读得对不对、有没有数据泄漏</text>
+<text x="122" y="1098" font-size="16" font-weight="500" fill="#4DBBD5" text-anchor="start">• 结果复核员 ×2：</text>
+<text x="266.3203125" y="1098" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">跑完后从日志把每个数字重算一遍</text>
+<line x1="996" y1="1031" x2="996" y2="1166" stroke="#D5DAE3" stroke-width="1.0" stroke-linecap="round"/>
+<text x="1012" y="1027" font-size="14.5" font-weight="700" fill="#4DBBD5" text-anchor="start">交出</text>
+<text x="1012" y="1047" font-size="16" font-weight="500" fill="#4DBBD5" text-anchor="start">• </text>
+<text x="1031.6015625" y="1047" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">冻结的结果</text>
+<text x="1012" y="1070" font-size="16" font-weight="500" fill="#4DBBD5" text-anchor="start">• </text>
+<text x="1031.6015625" y="1070" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">数字登记册（论文数字的唯一来源，附冻结来源清单）</text>
+<text x="1012" y="1093" font-size="16" font-weight="500" fill="#4DBBD5" text-anchor="start">• </text>
+<text x="1031.6015625" y="1093" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">论文红线 + 事实出处表</text>
+<polygon points="1018,1114.5 1024.5,1121 1018,1127.5 1011.5,1121" fill="#FFFFFF" stroke="#E64B35" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="1032" y="1126" font-size="14.5" font-weight="700" fill="#E64B35" text-anchor="start">你过目</text>
+<text x="1030" y="1146" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">每个里程碑完成后看一眼；</text>
+<text x="1030" y="1169" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">有待决事项才需要你裁决</text>
+<rect x="100" y="1224" width="1352" height="248" rx="8" fill="#FFFFFF" stroke="#00A087" stroke-width="1.5"/>
+<rect x="116" y="1237" width="192.0859375" height="28" rx="14" fill="#00A087"/>
+<text x="129" y="1258" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">④ 整理结果与写稿组</text>
+<text x="326.0859375" y="1257" font-size="17" font-weight="400" fill="#1F1F1F" text-anchor="start">先定故事线再动笔：先画图、再写作、再核引用，最后打包投稿与开源</text>
+<text x="1430" y="1258" font-size="14.5" font-weight="400" fill="#555555" text-anchor="end">MS0–MS4</text>
+<text x="122" y="1293" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 三位“第一作者”：</text>
+<text x="285.6015625" y="1293" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">读同一批结果，各提一条故事线</text>
+<text x="122" y="1319" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 故事线评审 ×2：</text>
+<text x="266.3203125" y="1319" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">按“读者关心吗、答案意外吗、证据够吗”等五项打分</text>
+<text x="122" y="1345" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 图表设计师（每图一位）：</text>
+<text x="333.6015625" y="1345" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">先出图再写字，图号按正文引用顺序排</text>
+<text x="122" y="1371" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 论文写手：</text>
+<text x="221.6015625" y="1371" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">只写故事线覆盖的内容，数字只从登记册取</text>
+<text x="122" y="1397" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 稿件评审 ×2：</text>
+<text x="250.3203125" y="1397" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">一位看“像不像论文”，一位查“数字和主张有没有越界”</text>
+<text x="122" y="1423" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 引用核对员（每节一位 + 至少两位抽查）：</text>
+<text x="445.921875" y="1423" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">逐条核DOI，回原文核说法</text>
+<text x="122" y="1449" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 投稿包检查员 + 开源仓检查员：</text>
+<text x="365.921875" y="1449" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">各过一遍清单，由你批准</text>
+<line x1="996" y1="1278" x2="996" y2="1458" stroke="#D5DAE3" stroke-width="1.0" stroke-linecap="round"/>
+<text x="1012" y="1274" font-size="14.5" font-weight="700" fill="#00A087" text-anchor="start">交出</text>
+<text x="1012" y="1294" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• </text>
+<text x="1031.6015625" y="1294" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">可投稿的论文</text>
+<text x="1012" y="1317" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• </text>
+<text x="1031.6015625" y="1317" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">投稿包（含声明、cover letter）</text>
+<text x="1012" y="1340" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• </text>
+<text x="1031.6015625" y="1340" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">可再生的开源仓库</text>
+<polygon points="1018,1361.5 1024.5,1368 1018,1374.5 1011.5,1368" fill="#E64B35"/>
+<text x="1032" y="1373" font-size="14.5" font-weight="700" fill="#E64B35" text-anchor="start">你拍板</text>
+<text x="1030" y="1393" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">选故事线与期刊</text>
+<text x="1030" y="1416" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">批准投稿与开源</text>
+<rect x="100" y="1516" width="1352" height="144" rx="8" fill="#FFFFFF" stroke="#E64B35" stroke-width="1.5"/>
+<rect x="116" y="1529" width="102.0859375" height="28" rx="14" fill="#E64B35"/>
+<text x="129" y="1550" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">⑤ 修正组</text>
+<text x="236.0859375" y="1549" font-size="17" font-weight="400" fill="#1F1F1F" text-anchor="start">审稿意见、你的修改意见、新补的实验，都从这里回到流程里</text>
+<text x="1430" y="1550" font-size="14.5" font-weight="400" fill="#555555" text-anchor="end">修改回路 · MS5</text>
+<text x="122" y="1585" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• 修订主管：</text>
+<text x="221.6015625" y="1585" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">先查哪些主张受影响，再决定回到哪一步；不许只换词不换框架</text>
+<text x="122" y="1611" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• 执行工程师（按“委托单”补实验）：</text>
+<text x="413.6015625" y="1611" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">新数字先进登记册，再进稿</text>
+<text x="122" y="1637" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• 复盘员：</text>
+<text x="205.6015625" y="1637" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">项目结束后把这次的经验写回流程，下次更顺</text>
+<line x1="996" y1="1570" x2="996" y2="1646" stroke="#D5DAE3" stroke-width="1.0" stroke-linecap="round"/>
+<text x="1012" y="1566" font-size="14.5" font-weight="700" fill="#E64B35" text-anchor="start">交出</text>
+<text x="1012" y="1586" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• </text>
+<text x="1031.6015625" y="1586" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">修订稿</text>
+<text x="1012" y="1609" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• </text>
+<text x="1031.6015625" y="1609" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">复盘报告（写回skill 的改进提案）</text>
+<text x="1012" y="1642" font-size="15" font-weight="400" fill="#555555" text-anchor="start">故事线被新结果推翻 → 回到④ 重新选</text>
+<line x1="82" y1="688" x2="82" y2="719" stroke="#3C5488" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="82,728 77.5,719 86.5,719" fill="#3C5488"/>
+<rect x="52" y="411" width="8" height="769" fill="#3C5488"/>
+<line x1="82" y1="935" x2="82" y2="966" stroke="#3C5488" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="82,975 77.5,966 86.5,966" fill="#3C5488"/>
+<line x1="82" y1="1182" x2="82" y2="1213" stroke="#00A087" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="82,1222 77.5,1213 86.5,1213" fill="#00A087"/>
+<line x1="82" y1="1474" x2="82" y2="1505" stroke="#00A087" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="82,1514 77.5,1505 86.5,1505" fill="#00A087"/>
+<rect x="52" y="1224" width="8" height="436" fill="#00A087"/>
+<text x="100" y="1690" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">总调度（主控）贯穿全程：拆活、派活、收结果、写存档，把该你拍板的事连事实带选项交给你。</text>
+<text x="48" y="1738" font-size="19" font-weight="700" fill="#1F1F1F" text-anchor="start">b</text>
+<text x="72" y="1738" font-size="20" font-weight="700" fill="#1F1F1F" text-anchor="start">靠什么防止出错：九道保险</text>
+<rect x="48.0" y="1784" width="456.0" height="140" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="48.0" y="1784" width="456.0" height="5" fill="#E64B35"/>
+<rect x="64.0" y="1804" width="28.0" height="28" rx="14" fill="#E64B35"/>
+<text x="78.0" y="1824" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="104.0" y="1824" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">关键产物都过“双人背靠背评审”</text>
+<text x="66.0" y="1858" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">两位互相看不见的评审各自挑错，改完再审，直到都只</text>
+<text x="66.0" y="1882" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">剩小意见。最多2+1 轮，到顶就交给你裁决。</text>
+<rect x="522.0" y="1784" width="456.0" height="140" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="522.0" y="1784" width="456.0" height="5" fill="#3C5488"/>
+<rect x="538.0" y="1804" width="28.0" height="28" rx="14" fill="#3C5488"/>
+<text x="552.0" y="1824" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="578.0" y="1824" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">实验前后两道强制审核</text>
+<text x="540.0" y="1858" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">开跑前两位审查员审代码，跑完后两位复核员从日志重</text>
+<text x="540.0" y="1882" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">算数字。任何理由都不能跳过。</text>
+<rect x="996.0" y="1784" width="456.0" height="140" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="996.0" y="1784" width="456.0" height="5" fill="#00A087"/>
+<rect x="1012.0" y="1804" width="28.0" height="28" rx="14" fill="#00A087"/>
+<text x="1026.0" y="1824" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="1052.0" y="1824" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">先核实事实，再设计方法</text>
+<text x="1014.0" y="1858" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">数据集有多少病例、哪年发表、许可能不能用，都查原</text>
+<text x="1014.0" y="1882" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">始出处；查不到的标“待核实”，不许进方案。</text>
+<rect x="48.0" y="1940" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="48.0" y="1940" width="456.0" height="5" fill="#4DBBD5"/>
+<rect x="64.0" y="1960" width="28.0" height="28" rx="14" fill="#4DBBD5"/>
+<text x="78.0" y="1980" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="104.0" y="1980" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">数字不许手抄</text>
+<text x="66.0" y="2014" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">论文、图、表里的每个结果数字，都来自脚本生成的数</text>
+<text x="66.0" y="2038" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">字登记册，并记下来源文件和校验值。</text>
+<rect x="522.0" y="1940" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="522.0" y="1940" width="456.0" height="5" fill="#7E6148"/>
+<rect x="538.0" y="1960" width="28.0" height="28" rx="14" fill="#7E6148"/>
+<text x="552.0" y="1980" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="578.0" y="1980" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">参考文献对照表</text>
+<text x="540.0" y="2014" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">每条引用登记一行，逐字段核对DOI；还要回原文核对</text>
+<text x="540.0" y="2038" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">“它是不是真这么写过”。对不上不许投。</text>
+<rect x="996.0" y="1940" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="996.0" y="1940" width="456.0" height="5" fill="#F39B7F"/>
+<rect x="1012.0" y="1960" width="28.0" height="28" rx="14" fill="#F39B7F"/>
+<text x="1026.0" y="1980" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="1052.0" y="1980" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">机器先查一遍文风</text>
+<text x="1014.0" y="2014" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">摘要塞了多少数字、小数位是否统一、内部黑话有没有</text>
+<text x="1014.0" y="2038" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">漏进正文、图表是否都被按序引用、有没有遗留“待确</text>
+<text x="1014.0" y="2062" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">认”。</text>
+<rect x="48.0" y="2120" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="48.0" y="2120" width="456.0" height="5" fill="#8491B4"/>
+<rect x="64.0" y="2140" width="28.0" height="28" rx="14" fill="#8491B4"/>
+<text x="78.0" y="2160" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="104.0" y="2160" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">说“做完了”要拿证据</text>
+<text x="66.0" y="2194" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">任何“完成 / 通过”都要附可复跑的检查脚本输出；评</text>
+<text x="66.0" y="2218" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">审员只能看、不能改；会话过期必须重审。</text>
+<rect x="522.0" y="2120" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="522.0" y="2120" width="456.0" height="5" fill="#E64B35"/>
+<rect x="538.0" y="2140" width="28.0" height="28" rx="14" fill="#E64B35"/>
+<text x="552.0" y="2160" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+<text x="578.0" y="2160" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">本地归档，随时续工</text>
+<text x="540.0" y="2194" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">计划、日志、评审记录、冻结文件都带编号和校验值，</text>
+<text x="540.0" y="2218" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">存进你电脑上的项目文件夹。换会话、换机器，读上一</text>
+<text x="540.0" y="2242" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">份存档就能接着干。</text>
+<rect x="996.0" y="2120" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="996.0" y="2120" width="456.0" height="5" fill="#00A087"/>
+<rect x="1012.0" y="2140" width="28.0" height="28" rx="14" fill="#00A087"/>
+<text x="1026.0" y="2160" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
+<text x="1052.0" y="2160" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">开源仓库从干净目录重建</text>
+<text x="1014.0" y="2194" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">不直接打包工作目录；自动扫密钥、缓存、本机路径；</text>
+<text x="1014.0" y="2218" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">论文里的数字能用仓库脚本重新算出来；你批准后才推</text>
+<text x="1014.0" y="2242" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">送。</text>
+<text x="48" y="2320" font-size="19" font-weight="700" fill="#1F1F1F" text-anchor="start">c</text>
+<text x="72" y="2320" font-size="20" font-weight="700" fill="#1F1F1F" text-anchor="start">怎么运转：每一轮都一样</text>
+<polygon points="48.0,2366 304.8,2366 320.8,2389.0 304.8,2412 48.0,2412" fill="#DCE3EE"/>
+<text x="188.4" y="2395.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">① 读上一轮存档</text>
+<polygon points="330.8,2366 587.6,2366 603.6,2389.0 587.6,2412 330.8,2412 346.8,2389.0" fill="#DCE3EE"/>
+<text x="471.20000000000005" y="2395.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">② 分头干活</text>
+<polygon points="613.6,2366 870.4000000000001,2366 886.4000000000001,2389.0 870.4000000000001,2412 613.6,2412 629.6,2389.0" fill="#DCE3EE"/>
+<text x="754.0" y="2395.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">③ 过审核（最多 2+1 轮）</text>
+<polygon points="896.4000000000001,2366 1153.2,2366 1169.2,2389.0 1153.2,2412 896.4000000000001,2412 912.4000000000001,2389.0" fill="#DCE3EE"/>
+<text x="1036.8000000000002" y="2395.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">④ 写存档</text>
+<polygon points="1179.2,2366 1436.0,2366 1452.0,2389.0 1436.0,2412 1179.2,2412 1195.2,2389.0" fill="#B09C85"/>
+<text x="1319.6000000000001" y="2395.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">⑤ 该你拍板的交给你</text>
+<text x="48" y="2442" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">全程归档在你电脑上的工作文件夹（调研夹 / 实验仓 / 稿件目录），每份阶段执行包都先核对里面的AGENTS.md（记着项目规矩的文件）是否在位；开源发布仓由干净目录构建，不放入内部纪律文件。</text>
+</svg>
