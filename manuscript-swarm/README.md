@@ -17,7 +17,8 @@ git clone https://github.com/doge-ac-cn/research-swarm.git <skills 目录>/resea
 ln -s research-swarm/manuscript-swarm <skills 目录>/manuscript-swarm
 ```
 
-之后在仓库里 `git pull`，两个 skill 一起更新。不方便用符号链接（例如 Windows 未开启开发者模式）时，
+之后在仓库里 `git pull`，两个 skill 一起更新。克隆后若 `research-swarm/` 里还没有 `manuscript-swarm/`，
+说明拿到的是尚未包含它的版本（旧克隆，或它还没并入你克隆的分支）：更新到包含它的版本再建链接。不方便用符号链接（例如 Windows 未开启开发者模式）时，
 把本目录复制到 skills 根目录下也可以，只是更新后要重新复制。
 
 ## 何时使用

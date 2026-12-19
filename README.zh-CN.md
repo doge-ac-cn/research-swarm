@@ -99,7 +99,7 @@ templates/
 examples/
   case-structure.md            # 真实项目三件套结构（脱敏）
 assets/
-  pipeline_overview.{zh,en}.{png,svg}  # 全流程图·通俗版（正典）
+  pipeline_overview.{zh,en}.{png,svg}  # 全流程图·通俗版（唯一一份）
   draw_overview.py            # 流程图生成脚本
 manuscript-swarm/            # 姊妹 skill：写稿、改稿、发布——有自己的 SKILL.md（安装见下）
   SKILL.md  references/  templates/  scripts/  examples/

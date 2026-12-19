@@ -622,6 +622,8 @@ def main(argv=None):
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--max-examples", type=int, default=8)
     a = ap.parse_args(argv)
+    if not os.path.exists(a.manuscript):
+        ap.error('manuscript not found: %s' % a.manuscript)
     cfg = dict(DEFAULT_CONFIG)
     if a.config:
         with open(a.config, encoding="utf-8") as fh:

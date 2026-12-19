@@ -84,7 +84,7 @@ templates/
 examples/
   case-structure.md            # minimal 3-document structure of a real project (desanitized)
 assets/
-  pipeline_overview.{zh,en}.{png,svg}  # plain-language overview figure (canonical copy)
+  pipeline_overview.{zh,en}.{png,svg}  # plain-language overview figure (the only copy)
   draw_overview.py            # figure generator (Pillow)
 manuscript-swarm/            # companion skill: writing, revision and release — its own SKILL.md (install below)
   SKILL.md  references/  templates/  scripts/  examples/

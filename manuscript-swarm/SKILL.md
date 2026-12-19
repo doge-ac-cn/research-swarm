@@ -50,7 +50,7 @@ MS0 结果解读与主线裁决 [人工] → MS1 图表先行（产出图数据 
 - `templates/`：主张表、图数据 manifest、引用登记册、投稿清单、写稿开工指令、`style_gate.json`
 - `scripts/style_gate.py`：机器检查（摘要数字、精度分级、两栏黑名单、图表首引顺序、孤儿面板、占位符）
 - `examples/case-structure.md`：写作与发布段的最小文档集
-- 共用件在 research-swarm：阶段执行包、委托单、变更单、结果登记册四个模板
+- 共用件在 research-swarm：阶段执行包、委托单、变更单、结果登记册四个模板（同仓 `../templates/`）
 
 ## 快速开始
 
