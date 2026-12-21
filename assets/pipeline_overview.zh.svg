@@ -118,22 +118,22 @@
 <rect x="100" y="1224" width="1352" height="248" rx="8" fill="#FFFFFF" stroke="#00A087" stroke-width="1.5"/>
 <rect x="116" y="1237" width="192.0859375" height="28" rx="14" fill="#00A087"/>
 <text x="129" y="1258" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">④ 整理结果与写稿组</text>
-<text x="326.0859375" y="1257" font-size="17" font-weight="400" fill="#1F1F1F" text-anchor="start">先定故事线再动笔：先画图、再写作、再核引用，最后打包投稿与开源</text>
-<text x="1430" y="1258" font-size="14.5" font-weight="400" fill="#555555" text-anchor="end">MS0–MS4</text>
-<text x="122" y="1293" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 三位“第一作者”：</text>
-<text x="285.6015625" y="1293" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">读同一批结果，各提一条故事线</text>
-<text x="122" y="1319" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 故事线评审 ×2：</text>
-<text x="266.3203125" y="1319" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">按“读者关心吗、答案意外吗、证据够吗”等五项打分</text>
-<text x="122" y="1345" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 图表设计师（每图一位）：</text>
-<text x="333.6015625" y="1345" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">先出图再写字，图号按正文引用顺序排</text>
-<text x="122" y="1371" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 论文写手：</text>
-<text x="221.6015625" y="1371" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">只写故事线覆盖的内容，数字只从登记册取</text>
-<text x="122" y="1397" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 稿件评审 ×2：</text>
-<text x="250.3203125" y="1397" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">一位看“像不像论文”，一位查“数字和主张有没有越界”</text>
-<text x="122" y="1423" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 引用核对员（每节一位 + 至少两位抽查）：</text>
-<text x="445.921875" y="1423" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">逐条核DOI，回原文核说法</text>
-<text x="122" y="1449" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 投稿包检查员 + 开源仓检查员：</text>
-<text x="365.921875" y="1449" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">各过一遍清单，由你批准</text>
+<text x="326.0859375" y="1257" font-size="17" font-weight="400" fill="#1F1F1F" text-anchor="start">先定主线与读者任务再动笔：图表先行、写作、目标期刊读者盲读、核引用，最后打包投稿与开源</text>
+<text x="1430" y="1258" font-size="14.5" font-weight="400" fill="#555555" text-anchor="end">MS-1–MS5</text>
+<text x="122" y="1293" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 主线与叙事：</text>
+<text x="237.6015625" y="1293" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">基于冻结结果组织叙事候选，由你选主线与期刊；定下目标读者要做的决定</text>
+<text x="122" y="1319" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 图表设计师：</text>
+<text x="237.6015625" y="1319" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">先出图再写字；图号按正文引用顺序排；数据可追溯到登记册</text>
+<text x="122" y="1345" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 论文写手：</text>
+<text x="221.6015625" y="1345" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">按主线写；数字只从登记册取；正文自足，不堆定义/逻辑词</text>
+<text x="122" y="1371" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 独立评审（按风险派）：</text>
+<text x="317.6015625" y="1371" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">分别看叙事/结构、主张/事实；人数与方式由主控决定</text>
+<text x="122" y="1397" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 目标期刊读者（MS2-R 盲读）：</text>
+<text x="369.53125" y="1397" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">只读正文/PDF，带真实阅读任务；报阅读体验，不当审稿人</text>
+<text x="122" y="1423" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 引用核对员：</text>
+<text x="237.6015625" y="1423" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">逐条核DOI，回原文核说法；抽查比例按风险定</text>
+<text x="122" y="1449" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• 投稿包与开源仓检查：</text>
+<text x="301.6015625" y="1449" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">按期刊/发布要求过清单；你批准后才投稿/推送</text>
 <line x1="996" y1="1278" x2="996" y2="1458" stroke="#D5DAE3" stroke-width="1.0" stroke-linecap="round"/>
 <text x="1012" y="1274" font-size="14.5" font-weight="700" fill="#00A087" text-anchor="start">交出</text>
 <text x="1012" y="1294" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• </text>
@@ -144,7 +144,7 @@
 <text x="1031.6015625" y="1340" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">可再生的开源仓库</text>
 <polygon points="1018,1361.5 1024.5,1368 1018,1374.5 1011.5,1368" fill="#E64B35"/>
 <text x="1032" y="1373" font-size="14.5" font-weight="700" fill="#E64B35" text-anchor="start">你拍板</text>
-<text x="1030" y="1393" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">选故事线与期刊</text>
+<text x="1030" y="1393" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">选主线与期刊</text>
 <text x="1030" y="1416" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">批准投稿与开源</text>
 <rect x="100" y="1516" width="1352" height="144" rx="8" fill="#FFFFFF" stroke="#E64B35" stroke-width="1.5"/>
 <rect x="116" y="1529" width="102.0859375" height="28" rx="14" fill="#E64B35"/>
@@ -177,49 +177,49 @@
 <text x="100" y="1690" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">总调度（主控）贯穿全程：拆活、派活、收结果、写存档，把该你拍板的事连事实带选项交给你。</text>
 <text x="48" y="1738" font-size="19" font-weight="700" fill="#1F1F1F" text-anchor="start">b</text>
 <text x="72" y="1738" font-size="20" font-weight="700" fill="#1F1F1F" text-anchor="start">靠什么防止出错：九道保险</text>
-<rect x="48.0" y="1784" width="456.0" height="140" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="48.0" y="1784" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
 <rect x="48.0" y="1784" width="456.0" height="5" fill="#E64B35"/>
 <rect x="64.0" y="1804" width="28.0" height="28" rx="14" fill="#E64B35"/>
 <text x="78.0" y="1824" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
-<text x="104.0" y="1824" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">关键产物都过“双人背靠背评审”</text>
-<text x="66.0" y="1858" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">两位互相看不见的评审各自挑错，改完再审，直到都只</text>
-<text x="66.0" y="1882" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">剩小意见。最多2+1 轮，到顶就交给你裁决。</text>
-<rect x="522.0" y="1784" width="456.0" height="140" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<text x="104.0" y="1824" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">关键产物由独立评审把关</text>
+<text x="66.0" y="1858" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">评审按风险派：实验/代码门保留双人背靠背；写作阶段</text>
+<text x="66.0" y="1882" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">由独立评审 + 目标期刊读者盲读判定可读性。人数与轮</text>
+<text x="66.0" y="1906" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">次由主控定，不收敛就交给你裁决。</text>
+<rect x="522.0" y="1784" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
 <rect x="522.0" y="1784" width="456.0" height="5" fill="#3C5488"/>
 <rect x="538.0" y="1804" width="28.0" height="28" rx="14" fill="#3C5488"/>
 <text x="552.0" y="1824" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
 <text x="578.0" y="1824" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">实验前后两道强制审核</text>
 <text x="540.0" y="1858" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">开跑前两位审查员审代码，跑完后两位复核员从日志重</text>
 <text x="540.0" y="1882" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">算数字。任何理由都不能跳过。</text>
-<rect x="996.0" y="1784" width="456.0" height="140" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="996.0" y="1784" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
 <rect x="996.0" y="1784" width="456.0" height="5" fill="#00A087"/>
 <rect x="1012.0" y="1804" width="28.0" height="28" rx="14" fill="#00A087"/>
 <text x="1026.0" y="1824" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
 <text x="1052.0" y="1824" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">先核实事实，再设计方法</text>
 <text x="1014.0" y="1858" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">数据集有多少病例、哪年发表、许可能不能用，都查原</text>
 <text x="1014.0" y="1882" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">始出处；查不到的标“待核实”，不许进方案。</text>
-<rect x="48.0" y="1940" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="48.0" y="1940" width="456.0" height="5" fill="#4DBBD5"/>
-<rect x="64.0" y="1960" width="28.0" height="28" rx="14" fill="#4DBBD5"/>
-<text x="78.0" y="1980" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
-<text x="104.0" y="1980" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">数字不许手抄</text>
-<text x="66.0" y="2014" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">论文、图、表里的每个结果数字，都来自脚本生成的数</text>
-<text x="66.0" y="2038" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">字登记册，并记下来源文件和校验值。</text>
-<rect x="522.0" y="1940" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="522.0" y="1940" width="456.0" height="5" fill="#7E6148"/>
-<rect x="538.0" y="1960" width="28.0" height="28" rx="14" fill="#7E6148"/>
-<text x="552.0" y="1980" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
-<text x="578.0" y="1980" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">参考文献对照表</text>
-<text x="540.0" y="2014" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">每条引用登记一行，逐字段核对DOI；还要回原文核对</text>
-<text x="540.0" y="2038" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">“它是不是真这么写过”。对不上不许投。</text>
-<rect x="996.0" y="1940" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="996.0" y="1940" width="456.0" height="5" fill="#F39B7F"/>
-<rect x="1012.0" y="1960" width="28.0" height="28" rx="14" fill="#F39B7F"/>
-<text x="1026.0" y="1980" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
-<text x="1052.0" y="1980" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">机器先查一遍文风</text>
-<text x="1014.0" y="2014" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">摘要塞了多少数字、小数位是否统一、内部黑话有没有</text>
-<text x="1014.0" y="2038" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">漏进正文、图表是否都被按序引用、有没有遗留“待确</text>
-<text x="1014.0" y="2062" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">认”。</text>
+<rect x="48.0" y="1964" width="456.0" height="140" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="48.0" y="1964" width="456.0" height="5" fill="#4DBBD5"/>
+<rect x="64.0" y="1984" width="28.0" height="28" rx="14" fill="#4DBBD5"/>
+<text x="78.0" y="2004" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="104.0" y="2004" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">数字不许手抄</text>
+<text x="66.0" y="2038" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">论文、图、表里的每个结果数字，都来自脚本生成的数</text>
+<text x="66.0" y="2062" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">字登记册，并记下来源文件和校验值。</text>
+<rect x="522.0" y="1964" width="456.0" height="140" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="522.0" y="1964" width="456.0" height="5" fill="#7E6148"/>
+<rect x="538.0" y="1984" width="28.0" height="28" rx="14" fill="#7E6148"/>
+<text x="552.0" y="2004" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="578.0" y="2004" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">参考文献对照表</text>
+<text x="540.0" y="2038" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">每条引用登记一行，逐字段核对DOI；还要回原文核对</text>
+<text x="540.0" y="2062" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">“它是不是真这么写过”。对不上不许投。</text>
+<rect x="996.0" y="1964" width="456.0" height="140" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="996.0" y="1964" width="456.0" height="5" fill="#F39B7F"/>
+<rect x="1012.0" y="1984" width="28.0" height="28" rx="14" fill="#F39B7F"/>
+<text x="1026.0" y="2004" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="1052.0" y="2004" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">机器只查确定性事实</text>
+<text x="1014.0" y="2038" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">占位符、登记册数字、图表引用等可机器核对的项；可</text>
+<text x="1014.0" y="2062" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">读性由目标期刊读者盲读判定，不靠词表或阈值。</text>
 <rect x="48.0" y="2120" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
 <rect x="48.0" y="2120" width="456.0" height="5" fill="#8491B4"/>
 <rect x="64.0" y="2140" width="28.0" height="28" rx="14" fill="#8491B4"/>
@@ -250,7 +250,7 @@
 <polygon points="330.8,2366 587.6,2366 603.6,2389.0 587.6,2412 330.8,2412 346.8,2389.0" fill="#DCE3EE"/>
 <text x="471.20000000000005" y="2395.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">② 分头干活</text>
 <polygon points="613.6,2366 870.4000000000001,2366 886.4000000000001,2389.0 870.4000000000001,2412 613.6,2412 629.6,2389.0" fill="#DCE3EE"/>
-<text x="754.0" y="2395.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">③ 过审核（最多 2+1 轮）</text>
+<text x="754.0" y="2395.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">③ 过评审/读者门</text>
 <polygon points="896.4000000000001,2366 1153.2,2366 1169.2,2389.0 1153.2,2412 896.4000000000001,2412 912.4000000000001,2389.0" fill="#DCE3EE"/>
 <text x="1036.8000000000002" y="2395.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">④ 写存档</text>
 <polygon points="1179.2,2366 1436.0,2366 1452.0,2389.0 1436.0,2412 1179.2,2412 1195.2,2389.0" fill="#B09C85"/>

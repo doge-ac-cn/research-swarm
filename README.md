@@ -27,7 +27,7 @@ and re-copy it after updates.
 **Use it**: open your agent in a new project folder and just say what you want —
 
 - "find me a topic in X" / "survey the public datasets for X" / "turn this idea into a research proposal or an experiment plan" → research-swarm
-- "write this up as a paper" / "revise the draft" / "check the references" / "get the repo ready for release" → manuscript-swarm
+- "write an outline or first draft" / "write this up as a paper" / "revise the draft" / "improve readability" / "check the references" / "get the repo ready for release" → manuscript-swarm
 
 The agent first asks you to fill in a goal form (scope, target journals, compute and time constraints, journal constraints),
 then runs the work in batches of sub-agents. The output is a set of documents (research proposal, experiment plan,

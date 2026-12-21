@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="2696" viewBox="0 0 1500 2696" font-family="Noto Sans CJK SC,Noto Sans SC,Source Han Sans SC,PingFang SC,Hiragino Sans GB,Microsoft YaHei,Arial,sans-serif">
-<rect width="1500" height="2696" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="2772" viewBox="0 0 1500 2772" font-family="Noto Sans CJK SC,Noto Sans SC,Source Han Sans SC,PingFang SC,Hiragino Sans GB,Microsoft YaHei,Arial,sans-serif">
+<rect width="1500" height="2772" fill="#FFFFFF"/>
 <text x="48" y="62" font-size="33" font-weight="700" fill="#1F1F1F" text-anchor="start">An on-call AI research team</text>
 <text x="48" y="98" font-size="18" font-weight="400" fill="#555555" text-anchor="start">Name a research direction and a crew of agent experts works like a lab, carrying it from the literature survey to the paper and the public repository. You only decide at a </text>
 <text x="48" y="123" font-size="18" font-weight="400" fill="#555555" text-anchor="start">few key points.</text>
@@ -118,28 +118,29 @@
 <text x="1032" y="1174" font-size="14.5" font-weight="700" fill="#E64B35" text-anchor="start">You sign off</text>
 <text x="1030" y="1194" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">a glance at each finished milestone;</text>
 <text x="1030" y="1217" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">you decide only if something is pending</text>
-<rect x="100" y="1272" width="1352" height="300" rx="8" fill="#FFFFFF" stroke="#00A087" stroke-width="1.5"/>
+<rect x="100" y="1272" width="1352" height="326" rx="8" fill="#FFFFFF" stroke="#00A087" stroke-width="1.5"/>
 <rect x="116" y="1285" width="198.5859375" height="28" rx="14" fill="#00A087"/>
 <text x="129" y="1306" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">④ Results &amp; writing</text>
-<text x="332.5859375" y="1305" font-size="17" font-weight="400" fill="#1F1F1F" text-anchor="start">Agree the storyline first; then figures, text, citations, submission and release</text>
-<text x="1430" y="1306" font-size="14.5" font-weight="400" fill="#555555" text-anchor="end">MS0–MS4</text>
-<text x="122" y="1341" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Three "first authors": </text>
-<text x="307.5546875" y="1341" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">read the same results, each proposes a storyline</text>
-<text x="122" y="1367" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Storyline reviewers ×2: </text>
-<text x="325.65625" y="1367" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">score on five points: does the reader care, is the answer surprising, is the evidence </text>
-<text x="142" y="1393" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">complete …</text>
-<text x="122" y="1419" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Figure designers (one per figure): </text>
-<text x="397.1484375" y="1419" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">figures before text; numbered in order of first citation</text>
-<text x="122" y="1445" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Writer: </text>
-<text x="197.4453125" y="1445" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">writes only what the storyline covers; numbers only from the registry</text>
-<text x="122" y="1471" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Manuscript reviewers ×2: </text>
-<text x="342.0" y="1471" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">one reads for narrative; one checks numbers and claims against the red lines</text>
-<text x="122" y="1497" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Citation checkers (one per section + at least two spot-checkers): </text>
-<text x="628.5625" y="1497" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">verify each DOI; check the original for what it </text>
-<text x="142" y="1523" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">really says</text>
-<text x="122" y="1549" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Submission and release checkers: </text>
-<text x="401.7265625" y="1549" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">each runs a checklist; you approve</text>
-<line x1="996" y1="1326" x2="996" y2="1558" stroke="#D5DAE3" stroke-width="1.0" stroke-linecap="round"/>
+<text x="332.5859375" y="1305" font-size="17" font-weight="400" fill="#1F1F1F" text-anchor="start">Mainline first: figures, text, reader gate, citations, submission, release</text>
+<text x="1430" y="1306" font-size="14.5" font-weight="400" fill="#555555" text-anchor="end">MS-1–MS5</text>
+<text x="122" y="1341" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Mainline &amp; narrative: </text>
+<text x="303.3515625" y="1341" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">propose storylines from frozen results; you pick the mainline and journal; define the </text>
+<text x="142" y="1367" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">reader's real task</text>
+<text x="122" y="1393" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Figure designers: </text>
+<text x="275.671875" y="1393" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">figures before text; numbered in order of first citation; data traced to the registry</text>
+<text x="122" y="1419" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Writer: </text>
+<text x="197.4453125" y="1419" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">writes the mainline; numbers only from the registry; self-contained prose; no term/logic piles</text>
+<text x="122" y="1445" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Independent reviewers (risk-based): </text>
+<text x="419.921875" y="1445" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">narrative/structure and claims/facts perspectives; count and format </text>
+<text x="142" y="1471" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">decided by the lead</text>
+<text x="122" y="1497" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Target-journal readers (MS2-R blind): </text>
+<text x="425.9765625" y="1497" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">read the main text/PDF only, with a real task; report reading experience, </text>
+<text x="142" y="1523" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">not a reviewer checklist</text>
+<text x="122" y="1549" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Citation checkers: </text>
+<text x="281.71875" y="1549" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">verify each DOI and what the original really says; spot-check share by risk</text>
+<text x="122" y="1575" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• Submission and release checks: </text>
+<text x="386.6015625" y="1575" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">run journal/release checklists; you approve before submission or push</text>
+<line x1="996" y1="1326" x2="996" y2="1584" stroke="#D5DAE3" stroke-width="1.0" stroke-linecap="round"/>
 <text x="1012" y="1322" font-size="14.5" font-weight="700" fill="#00A087" text-anchor="start">Hands over</text>
 <text x="1012" y="1342" font-size="16" font-weight="500" fill="#00A087" text-anchor="start">• </text>
 <text x="1031.6015625" y="1342" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">a submittable manuscript</text>
@@ -149,27 +150,27 @@
 <text x="1031.6015625" y="1388" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">a reproducible public repository</text>
 <polygon points="1018,1409.5 1024.5,1416 1018,1422.5 1011.5,1416" fill="#E64B35"/>
 <text x="1032" y="1421" font-size="14.5" font-weight="700" fill="#E64B35" text-anchor="start">You decide</text>
-<text x="1030" y="1441" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">pick the storyline and the journal</text>
+<text x="1030" y="1441" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">pick the mainline and the journal</text>
 <text x="1030" y="1464" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">approve submission and release</text>
-<rect x="100" y="1616" width="1352" height="152" rx="8" fill="#FFFFFF" stroke="#E64B35" stroke-width="1.5"/>
-<rect x="116" y="1629" width="123.546875" height="28" rx="14" fill="#E64B35"/>
-<text x="129" y="1650" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">⑤ Revision</text>
-<text x="257.546875" y="1649" font-size="17" font-weight="400" fill="#1F1F1F" text-anchor="start">Reviewer comments, your edits and new experiments re-enter the flow here</text>
-<text x="1430" y="1650" font-size="14.5" font-weight="400" fill="#555555" text-anchor="end">revision loop · MS5</text>
-<text x="122" y="1685" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• Revision lead: </text>
-<text x="251.2421875" y="1685" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">finds which claims are affected and which step to return to; never a mere word swap</text>
-<text x="122" y="1711" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• Run engineer (commissioned runs): </text>
-<text x="415.6484375" y="1711" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">new numbers enter the registry before the text</text>
-<text x="122" y="1737" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• Retrospective writer: </text>
-<text x="305.2265625" y="1737" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">after the project, feeds the lessons back into the process</text>
-<line x1="996" y1="1670" x2="996" y2="1754" stroke="#D5DAE3" stroke-width="1.0" stroke-linecap="round"/>
-<text x="1012" y="1666" font-size="14.5" font-weight="700" fill="#E64B35" text-anchor="start">Hands over</text>
-<text x="1012" y="1686" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• </text>
-<text x="1031.6015625" y="1686" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">the revised manuscript</text>
-<text x="1012" y="1709" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• </text>
-<text x="1031.6015625" y="1709" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">a retrospective (a change proposal for the skill)</text>
-<text x="1012" y="1742" font-size="15" font-weight="400" fill="#555555" text-anchor="start">a storyline overturned by new results → back to ④ to </text>
-<text x="1012" y="1762" font-size="15" font-weight="400" fill="#555555" text-anchor="start">choose again</text>
+<rect x="100" y="1642" width="1352" height="152" rx="8" fill="#FFFFFF" stroke="#E64B35" stroke-width="1.5"/>
+<rect x="116" y="1655" width="123.546875" height="28" rx="14" fill="#E64B35"/>
+<text x="129" y="1676" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="start">⑤ Revision</text>
+<text x="257.546875" y="1675" font-size="17" font-weight="400" fill="#1F1F1F" text-anchor="start">Reviewer comments, your edits and new experiments re-enter the flow here</text>
+<text x="1430" y="1676" font-size="14.5" font-weight="400" fill="#555555" text-anchor="end">revision loop · MS5</text>
+<text x="122" y="1711" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• Revision lead: </text>
+<text x="251.2421875" y="1711" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">finds which claims are affected and which step to return to; never a mere word swap</text>
+<text x="122" y="1737" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• Run engineer (commissioned runs): </text>
+<text x="415.6484375" y="1737" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">new numbers enter the registry before the text</text>
+<text x="122" y="1763" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• Retrospective writer: </text>
+<text x="305.2265625" y="1763" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">after the project, feeds the lessons back into the process</text>
+<line x1="996" y1="1696" x2="996" y2="1780" stroke="#D5DAE3" stroke-width="1.0" stroke-linecap="round"/>
+<text x="1012" y="1692" font-size="14.5" font-weight="700" fill="#E64B35" text-anchor="start">Hands over</text>
+<text x="1012" y="1712" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• </text>
+<text x="1031.6015625" y="1712" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">the revised manuscript</text>
+<text x="1012" y="1735" font-size="16" font-weight="500" fill="#E64B35" text-anchor="start">• </text>
+<text x="1031.6015625" y="1735" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">a retrospective (a change proposal for the skill)</text>
+<text x="1012" y="1768" font-size="15" font-weight="400" fill="#555555" text-anchor="start">a storyline overturned by new results → back to ④ to </text>
+<text x="1012" y="1788" font-size="15" font-weight="400" fill="#555555" text-anchor="start">choose again</text>
 <line x1="82" y1="713" x2="82" y2="744" stroke="#3C5488" stroke-width="1.8" stroke-linecap="round"/>
 <polygon points="82,753 77.5,744 86.5,744" fill="#3C5488"/>
 <rect x="52" y="436" width="8" height="792" fill="#3C5488"/>
@@ -177,98 +178,101 @@
 <polygon points="82,1000 77.5,991 86.5,991" fill="#3C5488"/>
 <line x1="82" y1="1230" x2="82" y2="1261" stroke="#00A087" stroke-width="1.8" stroke-linecap="round"/>
 <polygon points="82,1270 77.5,1261 86.5,1261" fill="#00A087"/>
-<line x1="82" y1="1574" x2="82" y2="1605" stroke="#00A087" stroke-width="1.8" stroke-linecap="round"/>
-<polygon points="82,1614 77.5,1605 86.5,1605" fill="#00A087"/>
-<rect x="52" y="1272" width="8" height="496" fill="#00A087"/>
-<text x="100" y="1798" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">One coordinator (the orchestrator) runs throughout: splits the work, dispatches, collects, archives, and brings you each decision with its facts and options.</text>
-<text x="48" y="1846" font-size="19" font-weight="700" fill="#1F1F1F" text-anchor="start">b</text>
-<text x="72" y="1846" font-size="20" font-weight="700" fill="#1F1F1F" text-anchor="start">What keeps it from going wrong: nine safeguards</text>
-<rect x="48.0" y="1892" width="456.0" height="186" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="48.0" y="1892" width="456.0" height="5" fill="#E64B35"/>
-<rect x="64.0" y="1912" width="28.0" height="28" rx="14" fill="#E64B35"/>
-<text x="78.0" y="1932" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
-<text x="104.0" y="1932" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">Every key artifact gets two blind reviewers</text>
-<text x="66.0" y="1966" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Two reviewers who cannot see each other find </text>
-<text x="66.0" y="1990" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">faults; re-review after fixes until only minor issues </text>
-<text x="66.0" y="2014" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">remain. At most 2+1 rounds, then it goes to you.</text>
-<rect x="522.0" y="1892" width="456.0" height="186" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="522.0" y="1892" width="456.0" height="5" fill="#3C5488"/>
-<rect x="538.0" y="1912" width="28.0" height="28" rx="14" fill="#3C5488"/>
-<text x="552.0" y="1932" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
-<text x="578.0" y="1932" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">Two mandatory gates around every </text>
-<text x="578.0" y="1954" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">experiment</text>
-<text x="540.0" y="1988" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Two reviewers check the code before the run; two </text>
-<text x="540.0" y="2012" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">re-derive the numbers from the logs afterwards. No </text>
-<text x="540.0" y="2036" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">excuse skips them.</text>
-<rect x="996.0" y="1892" width="456.0" height="186" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="996.0" y="1892" width="456.0" height="5" fill="#00A087"/>
-<rect x="1012.0" y="1912" width="28.0" height="28" rx="14" fill="#00A087"/>
-<text x="1026.0" y="1932" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
-<text x="1052.0" y="1932" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">Facts before methods</text>
-<text x="1014.0" y="1966" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">How many patients, where published, what the </text>
-<text x="1014.0" y="1990" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">license allows — checked at the source. Anything </text>
-<text x="1014.0" y="2014" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">unverifiable is marked and kept out of the plan.</text>
-<rect x="48.0" y="2094" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="48.0" y="2094" width="456.0" height="5" fill="#4DBBD5"/>
-<rect x="64.0" y="2114" width="28.0" height="28" rx="14" fill="#4DBBD5"/>
-<text x="78.0" y="2134" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
-<text x="104.0" y="2134" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">No hand-copied numbers</text>
-<text x="66.0" y="2168" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Every result number in the text, figures and tables </text>
-<text x="66.0" y="2192" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">comes from a script-generated number registry with </text>
-<text x="66.0" y="2216" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">source files and checksums.</text>
-<rect x="522.0" y="2094" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="522.0" y="2094" width="456.0" height="5" fill="#7E6148"/>
-<rect x="538.0" y="2114" width="28.0" height="28" rx="14" fill="#7E6148"/>
-<text x="552.0" y="2134" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
-<text x="578.0" y="2134" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">A reference cross-check table</text>
-<text x="540.0" y="2168" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">One row per citation, every field checked against the </text>
-<text x="540.0" y="2192" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">DOI; the original is also checked for what it really </text>
-<text x="540.0" y="2216" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">says. Unverified means no submission.</text>
-<rect x="996.0" y="2094" width="456.0" height="164" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="996.0" y="2094" width="456.0" height="5" fill="#F39B7F"/>
-<rect x="1012.0" y="2114" width="28.0" height="28" rx="14" fill="#F39B7F"/>
-<text x="1026.0" y="2134" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
-<text x="1052.0" y="2134" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">A machine pass on style first</text>
-<text x="1014.0" y="2168" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">How many numbers in the abstract, consistent </text>
-<text x="1014.0" y="2192" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">decimals, no internal jargon in the text, every figure </text>
-<text x="1014.0" y="2216" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">cited in order, no leftover placeholders.</text>
-<rect x="48.0" y="2274" width="456.0" height="188" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="48.0" y="2274" width="456.0" height="5" fill="#8491B4"/>
-<rect x="64.0" y="2294" width="28.0" height="28" rx="14" fill="#8491B4"/>
-<text x="78.0" y="2314" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
-<text x="104.0" y="2314" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">"Done" needs evidence</text>
-<text x="66.0" y="2348" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Any "done / passed" claim carries the output of a </text>
-<text x="66.0" y="2372" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">re-runnable check script; reviewers read but never </text>
-<text x="66.0" y="2396" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">write; expired reviews are redone.</text>
-<rect x="522.0" y="2274" width="456.0" height="188" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="522.0" y="2274" width="456.0" height="5" fill="#E64B35"/>
-<rect x="538.0" y="2294" width="28.0" height="28" rx="14" fill="#E64B35"/>
-<text x="552.0" y="2314" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
-<text x="578.0" y="2314" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">Local archive, resume anywhere</text>
-<text x="540.0" y="2348" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Plans, logs, reviews and frozen files carry IDs and </text>
-<text x="540.0" y="2372" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">checksums in folders on your machine. A new </text>
-<text x="540.0" y="2396" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">session or a new machine resumes from the last </text>
-<text x="540.0" y="2420" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">saved package.</text>
-<rect x="996.0" y="2274" width="456.0" height="188" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
-<rect x="996.0" y="2274" width="456.0" height="5" fill="#00A087"/>
-<rect x="1012.0" y="2294" width="28.0" height="28" rx="14" fill="#00A087"/>
-<text x="1026.0" y="2314" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
-<text x="1052.0" y="2314" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">Public repo rebuilt from a clean tree</text>
-<text x="1014.0" y="2348" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Never zip the working folder; secrets, caches and </text>
-<text x="1014.0" y="2372" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">local paths are scanned out; paper numbers can be </text>
-<text x="1014.0" y="2396" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">regenerated from the repo; you approve the push.</text>
-<text x="48" y="2498" font-size="19" font-weight="700" fill="#1F1F1F" text-anchor="start">c</text>
-<text x="72" y="2498" font-size="20" font-weight="700" fill="#1F1F1F" text-anchor="start">How it runs: every round is the same</text>
-<polygon points="48.0,2544 304.8,2544 320.8,2567.0 304.8,2590 48.0,2590" fill="#DCE3EE"/>
-<text x="188.4" y="2573.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">① Read the last saved package</text>
-<polygon points="330.8,2544 587.6,2544 603.6,2567.0 587.6,2590 330.8,2590 346.8,2567.0" fill="#DCE3EE"/>
-<text x="471.20000000000005" y="2573.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">② Work in parallel</text>
-<polygon points="613.6,2544 870.4000000000001,2544 886.4000000000001,2567.0 870.4000000000001,2590 613.6,2590 629.6,2567.0" fill="#DCE3EE"/>
-<text x="754.0" y="2573.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">③ Pass the review (2+1 rounds at most)</text>
-<polygon points="896.4000000000001,2544 1153.2,2544 1169.2,2567.0 1153.2,2590 896.4000000000001,2590 912.4000000000001,2567.0" fill="#DCE3EE"/>
-<text x="1036.8000000000002" y="2573.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">④ Write the archive</text>
-<polygon points="1179.2,2544 1436.0,2544 1452.0,2567.0 1436.0,2590 1179.2,2590 1195.2,2567.0" fill="#B09C85"/>
-<text x="1319.6000000000001" y="2573.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">⑤ Bring the decisions to you</text>
-<text x="48" y="2620" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">Everything is archived in your working folders — survey, experiments, manuscript — each checked every round for its AGENTS.md, the file that holds the project's rules; the public repo is built </text>
-<text x="48" y="2642" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">from a clean tree and never carries internal discipline files.</text>
+<line x1="82" y1="1600" x2="82" y2="1631" stroke="#00A087" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="82,1640 77.5,1631 86.5,1631" fill="#00A087"/>
+<rect x="52" y="1272" width="8" height="522" fill="#00A087"/>
+<text x="100" y="1824" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">One coordinator (the orchestrator) runs throughout: splits the work, dispatches, collects, archives, and brings you each decision with its facts and options.</text>
+<text x="48" y="1872" font-size="19" font-weight="700" fill="#1F1F1F" text-anchor="start">b</text>
+<text x="72" y="1872" font-size="20" font-weight="700" fill="#1F1F1F" text-anchor="start">What keeps it from going wrong: nine safeguards</text>
+<rect x="48.0" y="1918" width="456.0" height="212" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="48.0" y="1918" width="456.0" height="5" fill="#E64B35"/>
+<rect x="64.0" y="1938" width="28.0" height="28" rx="14" fill="#E64B35"/>
+<text x="78.0" y="1958" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="104.0" y="1958" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">Key artifacts get independent review</text>
+<text x="66.0" y="1992" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Review scales with risk: the experiment/code gates </text>
+<text x="66.0" y="2016" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">keep two blind reviewers; writing uses independent </text>
+<text x="66.0" y="2040" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">reviewers plus a blind target-journal reader gate. </text>
+<text x="66.0" y="2064" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Lead sets counts and rounds; unresolved issues </text>
+<text x="66.0" y="2088" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">come to you.</text>
+<rect x="522.0" y="1918" width="456.0" height="212" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="522.0" y="1918" width="456.0" height="5" fill="#3C5488"/>
+<rect x="538.0" y="1938" width="28.0" height="28" rx="14" fill="#3C5488"/>
+<text x="552.0" y="1958" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="578.0" y="1958" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">Two mandatory gates around every </text>
+<text x="578.0" y="1980" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">experiment</text>
+<text x="540.0" y="2014" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Two reviewers check the code before the run; two </text>
+<text x="540.0" y="2038" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">re-derive the numbers from the logs afterwards. No </text>
+<text x="540.0" y="2062" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">excuse skips them.</text>
+<rect x="996.0" y="1918" width="456.0" height="212" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="996.0" y="1918" width="456.0" height="5" fill="#00A087"/>
+<rect x="1012.0" y="1938" width="28.0" height="28" rx="14" fill="#00A087"/>
+<text x="1026.0" y="1958" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="1052.0" y="1958" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">Facts before methods</text>
+<text x="1014.0" y="1992" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">How many patients, where published, what the </text>
+<text x="1014.0" y="2016" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">license allows — checked at the source. Anything </text>
+<text x="1014.0" y="2040" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">unverifiable is marked and kept out of the plan.</text>
+<rect x="48.0" y="2146" width="456.0" height="188" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="48.0" y="2146" width="456.0" height="5" fill="#4DBBD5"/>
+<rect x="64.0" y="2166" width="28.0" height="28" rx="14" fill="#4DBBD5"/>
+<text x="78.0" y="2186" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="104.0" y="2186" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">No hand-copied numbers</text>
+<text x="66.0" y="2220" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Every result number in the text, figures and tables </text>
+<text x="66.0" y="2244" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">comes from a script-generated number registry with </text>
+<text x="66.0" y="2268" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">source files and checksums.</text>
+<rect x="522.0" y="2146" width="456.0" height="188" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="522.0" y="2146" width="456.0" height="5" fill="#7E6148"/>
+<rect x="538.0" y="2166" width="28.0" height="28" rx="14" fill="#7E6148"/>
+<text x="552.0" y="2186" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="578.0" y="2186" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">A reference cross-check table</text>
+<text x="540.0" y="2220" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">One row per citation, every field checked against the </text>
+<text x="540.0" y="2244" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">DOI; the original is also checked for what it really </text>
+<text x="540.0" y="2268" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">says. Unverified means no submission.</text>
+<rect x="996.0" y="2146" width="456.0" height="188" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="996.0" y="2146" width="456.0" height="5" fill="#F39B7F"/>
+<rect x="1012.0" y="2166" width="28.0" height="28" rx="14" fill="#F39B7F"/>
+<text x="1026.0" y="2186" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="1052.0" y="2186" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">Machines check facts only</text>
+<text x="1014.0" y="2220" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Placeholders, registry numbers and figure citations </text>
+<text x="1014.0" y="2244" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">— deterministic checks. Readability is judged by a </text>
+<text x="1014.0" y="2268" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">fresh target-journal reader, not by word lists or </text>
+<text x="1014.0" y="2292" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">thresholds.</text>
+<rect x="48.0" y="2350" width="456.0" height="188" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="48.0" y="2350" width="456.0" height="5" fill="#8491B4"/>
+<rect x="64.0" y="2370" width="28.0" height="28" rx="14" fill="#8491B4"/>
+<text x="78.0" y="2390" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
+<text x="104.0" y="2390" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">"Done" needs evidence</text>
+<text x="66.0" y="2424" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Any "done / passed" claim carries the output of a </text>
+<text x="66.0" y="2448" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">re-runnable check script; reviewers read but never </text>
+<text x="66.0" y="2472" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">write; expired reviews are redone.</text>
+<rect x="522.0" y="2350" width="456.0" height="188" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="522.0" y="2350" width="456.0" height="5" fill="#E64B35"/>
+<rect x="538.0" y="2370" width="28.0" height="28" rx="14" fill="#E64B35"/>
+<text x="552.0" y="2390" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
+<text x="578.0" y="2390" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">Local archive, resume anywhere</text>
+<text x="540.0" y="2424" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Plans, logs, reviews and frozen files carry IDs and </text>
+<text x="540.0" y="2448" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">checksums in folders on your machine. A new </text>
+<text x="540.0" y="2472" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">session or a new machine resumes from the last </text>
+<text x="540.0" y="2496" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">saved package.</text>
+<rect x="996.0" y="2350" width="456.0" height="188" rx="8" fill="#FFFFFF" stroke="#D5DAE3" stroke-width="1.2"/>
+<rect x="996.0" y="2350" width="456.0" height="5" fill="#00A087"/>
+<rect x="1012.0" y="2370" width="28.0" height="28" rx="14" fill="#00A087"/>
+<text x="1026.0" y="2390" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
+<text x="1052.0" y="2390" font-size="17.5" font-weight="700" fill="#1F1F1F" text-anchor="start">Public repo rebuilt from a clean tree</text>
+<text x="1014.0" y="2424" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">Never zip the working folder; secrets, caches and </text>
+<text x="1014.0" y="2448" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">local paths are scanned out; paper numbers can be </text>
+<text x="1014.0" y="2472" font-size="16" font-weight="400" fill="#1F1F1F" text-anchor="start">regenerated from the repo; you approve the push.</text>
+<text x="48" y="2574" font-size="19" font-weight="700" fill="#1F1F1F" text-anchor="start">c</text>
+<text x="72" y="2574" font-size="20" font-weight="700" fill="#1F1F1F" text-anchor="start">How it runs: every round is the same</text>
+<polygon points="48.0,2620 304.8,2620 320.8,2643.0 304.8,2666 48.0,2666" fill="#DCE3EE"/>
+<text x="188.4" y="2649.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">① Read the last saved package</text>
+<polygon points="330.8,2620 587.6,2620 603.6,2643.0 587.6,2666 330.8,2666 346.8,2643.0" fill="#DCE3EE"/>
+<text x="471.20000000000005" y="2649.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">② Work in parallel</text>
+<polygon points="613.6,2620 870.4000000000001,2620 886.4000000000001,2643.0 870.4000000000001,2666 613.6,2666 629.6,2643.0" fill="#DCE3EE"/>
+<text x="754.0" y="2649.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">③ Pass review / reader gate</text>
+<polygon points="896.4000000000001,2620 1153.2,2620 1169.2,2643.0 1153.2,2666 896.4000000000001,2666 912.4000000000001,2643.0" fill="#DCE3EE"/>
+<text x="1036.8000000000002" y="2649.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">④ Write the archive</text>
+<polygon points="1179.2,2620 1436.0,2620 1452.0,2643.0 1436.0,2666 1179.2,2666 1195.2,2643.0" fill="#B09C85"/>
+<text x="1319.6000000000001" y="2649.0" font-size="15.5" font-weight="500" fill="#1F1F1F" text-anchor="middle">⑤ Bring the decisions to you</text>
+<text x="48" y="2696" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">Everything is archived in your working folders — survey, experiments, manuscript — each checked every round for its AGENTS.md, the file that holds the project's rules; the public repo is built </text>
+<text x="48" y="2718" font-size="15.5" font-weight="400" fill="#555555" text-anchor="start">from a clean tree and never carries internal discipline files.</text>
 </svg>
